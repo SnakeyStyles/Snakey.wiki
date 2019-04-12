@@ -48,7 +48,7 @@ Example:
 | `style_type` | either [`"style"`](#style-schema) or [`"component"`](#component-schema) | The type of style being loaded. | (required) |
 | `name` | string, min 3, max 50 | The name of the style. | (required) |
 | `description` | string, max 200 | The description of the style. | *undefined* |
-| `version` | string (see [semver](semver.org)) | The version of the style. | (required) |
+| `version` | string (see [semver.org](https://semver.org/)) | The version of the style. | (required) |
 | `tags` | array[string, min 2, max, 20], min 1 | The tags associated with the style. | *undefined* |
 | `urls` | array (see [URLs](#urls)) | The URLs the style will match to. | (required) |
 | `css_link` | string, url | The URL that points to CSS that the style will use. | (required unless `js_link` exists) |
