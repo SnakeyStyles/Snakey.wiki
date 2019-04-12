@@ -54,7 +54,6 @@ Example:
 | `css_link` | string, url | The URL that points to CSS that the style will use. | (required unless `js_link` exists) |
 | `js_link` | string, url | The URL that points to JS that the style will use. | (required unless `css_link` exists) |
 | `homepage` | string, url | The homepage to the style. | *undefined* |
-| `builtin_components` | object (see [Defining Built-in Components](#defining-built-in-components)) | The homepage to the style. | *undefined* |
 
 ### Style Type
 
@@ -66,6 +65,7 @@ Example:
 | `author` | string, min 3, max 50 | The name of the author. | (required) |
 | `urls` | array (see [URLs](#urls)) | The URLs the style will match to. | (required) |
 | `simple_url` | string, url | The URL the style mainly uses. Only has the domain and subdomain. | *undefined* |
+| `builtin_components` | object (see [Defining Built-in Components](#defining-built-in-components)) | The components to the style. | *undefined* |
 
 ### Component Type
 
