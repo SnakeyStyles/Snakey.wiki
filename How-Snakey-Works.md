@@ -2,7 +2,8 @@
 
 ## Styles
 Every style has a style ID, which might look something like: `snakey.example`.  
-Two styles cannot have the same ID. Once a style is added, you can use it then and there.  
+Two styles cannot have the same ID. Once a style is added, you can use it then and there. 
+Snakey manifests have the extension `.snakey` or `.snakey.json`. You can see what makes up a manifest [[here|How-to-create-a-manifest]].
 
 ### Components
 Styles can have sub-styles or components which serve as an addition to the parent style.  
