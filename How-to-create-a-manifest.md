@@ -29,12 +29,54 @@ Example:
 {
   "id": "snakey.example",
   ...
-  // The component will have the ID `snakey.example.example` internally.
+  // The component will have the ID "snakey.example.example" internally.
   "builtin_components" : {
     "example": {
       "name": "Example Component",
       "version": "1.0.0",
       "css_link": "https://example.com/style.css"
+    }
+  }
+}
+```
+
+## Defining Settings
+
+To define settings, you use the system similar to defining [built-in components](#defining-built-in-components). The keys `type`, `title` and `default` in the settings object are required.
+
+Setting Types Example:
+```js
+{
+  ...
+  "settings" : {
+    "text-key": {
+      "type": "text",
+      "title": "Text Setting",
+      "default": "helloworld",
+      "quotes": true, // optional, wraps the texts in quotes
+      "url": true // optional, wraps the texts in url()
+    },
+    "number-key": {
+      "type": "number",
+      "title": "Number Setting",
+      "default": 1,
+      "suffix": "px" // optional, appends the text to the number
+    },
+    "dropdown-key": {
+      "type": "dropdown",
+      "title": "Dropdown Setting",
+      "default": "def",
+      "options": { // required
+        "def": "Default Setting",
+        "def2": "Setting 2"
+      }
+    },
+    "bool-key": {
+      "type": "boolean",
+      "title": "Boolean Setting",
+      "default": true,
+      "text_if_true": "aaa", // optional, uses this text if the setting is true
+      "text_if_false": "aaa" // optional, uses this text if the setting is false
     }
   }
 }
@@ -54,6 +96,7 @@ Example:
 | `css_link` | string, url | The URL that points to CSS that the style will use. | (required unless `js_link` exists) |
 | `js_link` | string, url | The URL that points to JS that the style will use. | (required unless `css_link` exists) |
 | `homepage` | string, url | The homepage to the style. | *undefined* |
+| `settings` | object (see [Settings](#defining-settings)) | The settings the style can be configured with. | *undefined* |
 
 ### Style Type
 
