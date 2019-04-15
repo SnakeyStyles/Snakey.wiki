@@ -75,8 +75,8 @@ Setting Types Example:
       "type": "boolean",
       "title": "Boolean Setting",
       "default": true,
-      "text_if_true": "aaa", // optional, uses this text if the setting is true
-      "text_if_false": "aaa" // optional, uses this text if the setting is false
+      "if_true": "aaa", // optional, uses this text if the setting is true
+      "if_false": "aaa" // optional, uses this text if the setting is false
     }
   }
 }
